@@ -1,76 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lab1-App</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="CSS/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>T-shirt black, Fumble shop</title>
+  <meta name="description" content="Discover pure comfort with the Fumble T-shirt in black. Made from 100% cotton and featuring a sleek screen-printed logo on the front.">
+  <meta name="theme-color" content="#0c3c3b">
+  <link rel="icon" href="Images/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
-    <div class="home">
-        <div class="landing-page">
-            <div class="header T-shirt">
-                <h1 class="title Large">T-shirt black</h1>
-            </div>
-
-            <div class="about-heading">
-                <div class="heading"></div>
-            </div>
-        </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="logo" href="index.html"><img src="Images/logo.svg" alt="Fumble home" width="132" height="36"></a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg><span>Home</span></a></li>
+        <li><a href="shop.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l1 14H4z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg><span>Shop</span></a></li>
+        <li><a href="events.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M3.5 10h17M8 2.5V7M16 2.5V7"/></svg><span>Events</span></a></li>
+        <li><a href="cart.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l3 12.5h10.5L21 7H6"/></svg><span>Cart</span><b class="count" data-cart-count hidden></b></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="block product">
+      <p class="back"><a href="shop.html">Back to the shop</a></p>
+      <div class="product-grid">
+        <div class="shot shot-shirt-black"><img src="Images/shirt-black.webp" alt="Fumble T-shirt black" width="664" height="664"></div>
+        <form class="buy" data-add="T-shirt-black">
+          <h1>T-shirt black</h1>
+          <p class="price">€24.99</p>
+          <p>Discover pure comfort with the Fumble T-shirt in black. Made from 100% cotton and featuring a sleek screen-printed logo on the front.</p>
+          <fieldset class="sizes">
+            <legend>Size</legend>
+            <label><input type="radio" name="size" value="XS"><span>XS</span></label>
+            <label><input type="radio" name="size" value="S"><span>S</span></label>
+            <label><input type="radio" name="size" value="M" checked><span>M</span></label>
+            <label><input type="radio" name="size" value="L"><span>L</span></label>
+          </fieldset>
+          <div class="qty">
+            <label for="qty">Quantity</label>
+            <input id="qty" name="qty" type="number" min="1" max="20" value="1" inputmode="numeric">
+          </div>
+          <button class="btn" type="submit">Add to cart</button>
+        </form>
+      </div>
+      <section class="also">
+        <h2>Also from the club</h2>
+        <ul class="grid">
+      <li class="card" data-kind="clothing">
+        <a href="T-shirt-green.html">
+          <span class="shot shot-shirt-green"><img src="Images/shirt-green.webp" alt="" loading="lazy" width="664" height="664"></span>
+          <h3>T-shirt green</h3>
+          <span class="price">€24.99</span>
+        </a>
+      </li>
+      <li class="card" data-kind="clothing">
+        <a href="Cap.html">
+          <span class="shot shot-cap"><img src="Images/cap.webp" alt="" loading="lazy" width="664" height="664"></span>
+          <h3>Cap</h3>
+          <span class="price">€9.99</span>
+        </a>
+      </li>
+      <li class="card" data-kind="accessories">
+        <a href="Notebook.html">
+          <span class="shot shot-notebook"><img src="Images/notebook.webp" alt="" loading="lazy" width="664" height="664"></span>
+          <h3>Notebook</h3>
+          <span class="price">€9.99</span>
+        </a>
+      </li>
+      <li class="card" data-kind="accessories">
+        <a href="Pen.html">
+          <span class="shot shot-pen"><img src="Images/pen.webp" alt="" loading="lazy" width="664" height="664"></span>
+          <h3>Pen</h3>
+          <span class="price">€1.99</span>
+        </a>
+      </li>
+        </ul>
+      </section>
     </div>
-
-    <div class="container">
-        <img class="container-image" src="Images/shirt black.svg" alt="Image T-shirt black">
-        <h1 class="price">€24.99</h1>
-        
-            <div class="size">
-                <p class="size-seperate">XS</p>
-                <p class="size-seperate">S</p>
-                <p class="size-seperate Active">M</p>
-                <p class="size-seperate">L</p>
-            </div>
-
-                <p class="add-to">Add to cart</p>
-                <p>Discover pure comfort with
-                 the FUMBLE T-SHIRT in black.
-                 Made from 100% cotton and
-                 featuring a sleek screen-
-                 printed logo on the front.</p>
-    </div>
-
-    <div class="navigation">
-        <div class="home-icon">
-            <div class="nav-icon">
-                <a href="index.html"><i class="fa-solid fa-house"></i></a>
-            </div>
-            <div class="nav-text">Home</div>
-        </div>
-    
-        <div class="shop-icon">
-            <div class="nav-icon active">
-                <a href="shop.html"><i class="fa-solid fa-bag-shopping"></i></a>
-            </div>
-            <div class="nav-text active">Shop</div>
-        </div>
-        
-        <div class="events-icon">
-            <div class="nav-icon">
-                <a href="events.html"><i class="fa-solid fa-calendar"></i></a>
-            </div>
-            <div class="nav-text">Events</div>
-        </div>
-
-        <div class="cart-icon">
-            <div class="nav-icon">
-                <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
-            </div>
-            <div class="nav-text">Cart</div>
-        </div>
-    </div>
-
-
+  </main>
+  <footer class="foot">
+    <p>Fumble, stumble less and learn more. Student project, Lab 1 (group 4).</p>
+  </footer>
+  <p class="toast" role="status" aria-live="polite" data-toast></p>
+  <script src="js/app.js"></script>
 </body>
+</html>

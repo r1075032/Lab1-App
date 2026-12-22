@@ -1,121 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lab1-App</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="CSS/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Events, study together with Fumble</title>
+  <meta name="description" content="Join a Fumble study session at Campus de Ham and study in a silent place, alone or with friends.">
+  <meta name="theme-color" content="#0c3c3b">
+  <link rel="icon" href="Images/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
-    <div class="home">
-        <div class="landing-page">
-            <a href="index.html"><div class="header">
-                    <div class="logo">
-                        <div class="logo-image">
-                            <img src="Images/logo.svg" alt="logo-image">
-                        </div>
-                    </div>
-            </div></a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="logo" href="index.html"><img src="Images/logo.svg" alt="Fumble home" width="132" height="36"></a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg><span>Home</span></a></li>
+        <li><a href="shop.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l1 14H4z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg><span>Shop</span></a></li>
+        <li><a href="events.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M3.5 10h17M8 2.5V7M16 2.5V7"/></svg><span>Events</span></a></li>
+        <li><a href="cart.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l3 12.5h10.5L21 7H6"/></svg><span>Cart</span><b class="count" data-cart-count hidden></b></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="block">
+      <h1>Events</h1>
+      <p class="lead">Here you can join our events. We are currently organizing study events for students, so you can study in a silent place alone or with friends.</p>
+      <ul class="events">
+      <li class="event" data-event="study-15">
+        <img src="Images/event-1.webp" alt="Students around a table during a study session" loading="lazy" width="746" height="462">
+        <div class="event-text">
+          <h2>Study session</h2>
+          <p>Study together for upcoming exams.</p>
+          <ul class="facts">
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M3.5 10h17M8 2.5V7M16 2.5V7"/></svg>December 15</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>7:00 PM</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s7-6.5 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9.500" r="2.5"/></svg>Campus de Ham</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c.5-4 3-6 6.500-6s6 2 6.500 6M16 5a3.500 3.500 0 0 1 0 6.500M18 14.500c2 .8 3.200 2.600 3.500 5.500"/></svg><span><span data-attendees="45">45</span> attendees</span></li>
+          </ul>
+          <button class="btn" type="button" data-register aria-pressed="false">Register</button>
         </div>
-    </div>
-
-    <div class="intro-description">
-        <p>Here you can join our events. We are currently <br> 
-            organizing study events for students so you <br> 
-            can study in a silent place alone or with friends.</p>
-    </div>
-
-    <div class="products">
-        <div class="event-grid active-gridd">
-            <div class="event-card">
-
-                    <img src="Images/event.svg" alt="Image Events">
-                    <h3>Study session</h3>
-                    <p class="study">Study together for upcoming exams.</p>
-
-                    <div class="icon-event">
-                        <i class="fa-solid fa-calendar"></i>
-                        <p>december 15</p>
-                    </div>
-
-                    <div class="icon-event">
-                        <i class="fa-solid fa-clock"></i>
-                        <p>7:00 PM</p>
-                    </div>
-
-                    <div class="icon-event">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <p>Campus de Ham</p>
-                    </div>
-
-                    <div class="icon-event">
-                        <i class="fa-solid fa-user-group"></i>
-                        <p>45 attendees</p>
-                    </div>
-
-                    <a href="#"><p class="register">Register</p></a>
-
-                    <br><br>
-
-                    <img src="Images/event1.svg" alt="Image Events">
-                    <h3>Study session</h3>
-                    <p class="study">Study together for upcoming exams.</p>
-
-                    <div class="icon-event">
-                        <i class="fa-solid fa-calendar"></i>
-                        <p>december 16</p>
-                    </div>
-
-                    <div class="icon-event">
-                        <i class="fa-solid fa-clock"></i>
-                        <p>7:00 PM</p>
-                    </div>
-
-                    <div class="icon-event">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <p>Campus de Ham</p>
-                    </div>
-
-                    <div class="icon-event">
-                        <i class="fa-solid fa-user-group"></i>
-                        <p>45 attendees</p>
-                    </div>
-                    
-                    <a href="#"><p class="register">Register</p></a>
-            </div>
+      </li>
+      <li class="event" data-event="study-16">
+        <img src="Images/event-2.webp" alt="Students around a table during a study session" loading="lazy" width="746" height="462">
+        <div class="event-text">
+          <h2>Study session</h2>
+          <p>Study together for upcoming exams.</p>
+          <ul class="facts">
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M3.5 10h17M8 2.5V7M16 2.5V7"/></svg>December 16</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>7:00 PM</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s7-6.5 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9.500" r="2.5"/></svg>Campus de Ham</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c.5-4 3-6 6.500-6s6 2 6.500 6M16 5a3.500 3.500 0 0 1 0 6.500M18 14.500c2 .8 3.200 2.600 3.500 5.500"/></svg><span><span data-attendees="45">45</span> attendees</span></li>
+          </ul>
+          <button class="btn" type="button" data-register aria-pressed="false">Register</button>
         </div>
-
-    <div class="navigation">
-        <div class="home-icon">
-            <div class="nav-icon">
-                <a href="index.html"><i class="fa-solid fa-house"></i></a>
-            </div>
-            <div class="nav-text">Home</div>
-        </div>
-    
-        <div class="shop-icon">
-            <div class="nav-icon">
-                <a href="shop.html"><i class="fa-solid fa-bag-shopping"></i></a>
-            </div>
-            <div class="nav-text">Shop</div>
-        </div>
-        
-        <div class="events-icon">
-            <div class="nav-icon active">
-                <a href="events.html"><i class="fa-solid fa-calendar"></i></a>
-            </div>
-            <div class="nav-text active">Events</div>
-        </div>
-
-        <div class="cart-icon">
-            <div class="nav-icon">
-                <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
-            </div>
-            <div class="nav-text">Cart</div>
-        </div>
-    </div>
+      </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="foot">
+    <p>Fumble, stumble less and learn more. Student project, Lab 1 (group 4).</p>
+  </footer>
+  <p class="toast" role="status" aria-live="polite" data-toast></p>
+  <script src="js/app.js"></script>
 </body>
+</html>
